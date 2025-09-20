@@ -1,0 +1,29 @@
+{
+  "type": "module",
+  "name": "yes",
+  "version": "yes",
+  "main": "yes",
+  "repository": "no",
+  "author": "rubel",
+  "license": "gpl",
+  "private": true,
+  "scripts": {
+    "start": "cross-env NODE_ENV=staging nodemon index",
+    "production": "cross-env NODE_ENV=production nodemon index",
+    "lint": "eslint . --ext .js,.mjs",
+    "lint:fix": "eslint . --ext .js,.mjs --fix"
+  },
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "eslint": "8.2.0",
+    "eslint-config-airbnb-base": "15.0.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "2.25.2",
+    "eslint-plugin-prettier": "^5.5.4",
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "global": "^4.4.0",
+    "nodemon": "^3.1.10"
+  }
+}
